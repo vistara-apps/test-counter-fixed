@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Magical Default Theme - Dark blue to purple gradient with silver accents */
+    --color-bg: linear-gradient(135deg, #1e3a8a 0%, #581c87 100%);
+    --color-fg: #f8fafc;
+    --color-accent: #c0c0c0;
+    --color-accent-hover: #e5e5e5;
+    --border-radius: 1.5rem;
+  }
+
+  [data-theme="celo"] {
+    --color-bg: #000000;
+    --color-fg: #ffffff;
+    --color-accent: #fbcc5c;
+    --color-accent-hover: #fcd978;
+    --border-radius: 0.25rem;
+  }
+
+  [data-theme="solana"] {
+    --color-bg: #1a0b2e;
+    --color-fg: #ffffff;
+    --color-accent: #9945ff;
+    --color-accent-hover: #b366ff;
+    --border-radius: 0.75rem;
+  }
+
+  [data-theme="base"] {
+    --color-bg: #0a1929;
+    --color-fg: #e3f2fd;
+    --color-accent: #0052ff;
+    --color-accent-hover: #3374ff;
+    --border-radius: 1rem;
+  }
+
+  [data-theme="coinbase"] {
+    --color-bg: #0d1b2a;
+    --color-fg: #e0f2fe;
+    --color-accent: #0052ff;
+    --color-accent-hover: #3374ff;
+    --border-radius: 0.5rem;
+  }
+
+  * {
+    @apply border-gray-700;
+  }
+
+  body {
+    background: linear-gradient(135deg, #1e3a8a 0%, #581c87 100%);
+    color: #f8fafc;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    min-height: 100vh;
+  }
+
+  [data-theme="celo"] body {
+    background: #000000;
+  }
+
+  [data-theme="solana"] body {
+    background: #1a0b2e;
+  }
+
+  [data-theme="base"] body {
+    background: #0a1929;
+  }
+
+  [data-theme="coinbase"] body {
+    background: #0d1b2a;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .btn-magical {
+    @apply bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 font-bold hover:from-blue-700 hover:to-purple-700 transition-all duration-200 shadow-lg hover:shadow-xl;
+    border-radius: var(--border-radius);
+  }
+
+  .counter-display {
+    @apply glass-card p-8 text-center;
+    border-radius: var(--border-radius);
+  }
+}
