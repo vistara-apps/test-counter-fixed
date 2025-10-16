@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Test Counter Fixed",
+    "subtitle": "Built with Zara",
+    "description": "Test Counter Fixed is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://testcounterfixed-6onp.vercel.app",
+    "splashImageUrl": "https://testcounterfixed-6onp.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://testcounterfixed-6onp.vercel.app/image.png",
+    "tagline": "Test Counter Fixed",
+    "screenshotUrls": [
+      "https://testcounterfixed-6onp.vercel.app/screenshot.png",
+      "https://testcounterfixed-6onp.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://testcounterfixed-6onp.vercel.app/api/webhook"
+  }
+}
